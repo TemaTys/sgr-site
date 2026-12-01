@@ -235,6 +235,66 @@
         "hi"
       ],
       "frequency": "once"
+    },
+    {
+      "id": "pop_year2027_en",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_year2027_en.webp",
+      "link": "https://obereg.app/?src=app&b=pop_year2027&lang=en",
+      "lang": [
+        "en"
+      ],
+      "from": "2026-12-18",
+      "to": "2027-01-07",
+      "frequency": "daily"
+    },
+    {
+      "id": "pop_year2027_ru",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_year2027_ru.webp",
+      "link": "https://obereg.app/?src=app&b=pop_year2027&lang=ru",
+      "lang": [
+        "ru"
+      ],
+      "from": "2026-12-18",
+      "to": "2027-01-07",
+      "frequency": "daily"
+    },
+    {
+      "id": "pop_year2027_es",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_year2027_es.webp",
+      "link": "https://obereg.app/?src=app&b=pop_year2027&lang=es",
+      "lang": [
+        "es"
+      ],
+      "from": "2026-12-18",
+      "to": "2027-01-07",
+      "frequency": "daily"
+    },
+    {
+      "id": "pop_year2027_pt-BR",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_year2027_pt-BR.webp",
+      "link": "https://obereg.app/?src=app&b=pop_year2027&lang=pt-BR",
+      "lang": [
+        "pt-BR"
+      ],
+      "from": "2026-12-18",
+      "to": "2027-01-07",
+      "frequency": "daily"
+    },
+    {
+      "id": "pop_year2027_hi",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_year2027_hi.webp",
+      "link": "https://obereg.app/?src=app&b=pop_year2027&lang=hi",
+      "lang": [
+        "hi"
+      ],
+      "from": "2026-12-18",
+      "to": "2027-01-07",
+      "frequency": "daily"
     }
   ]
 }
