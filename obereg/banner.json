@@ -54,7 +54,9 @@
       "lang": [
         "en"
       ],
-      "frequency": "once"
+      "from": "2026-12-01",
+      "to": "2026-12-17",
+      "frequency": "daily"
     },
     {
       "id": "pop_attract_ru",
@@ -64,7 +66,9 @@
       "lang": [
         "ru"
       ],
-      "frequency": "once"
+      "from": "2026-12-01",
+      "to": "2026-12-17",
+      "frequency": "daily"
     },
     {
       "id": "pop_attract_es",
@@ -74,7 +78,9 @@
       "lang": [
         "es"
       ],
-      "frequency": "once"
+      "from": "2026-12-01",
+      "to": "2026-12-17",
+      "frequency": "daily"
     },
     {
       "id": "pop_attract_pt-BR",
@@ -84,7 +90,9 @@
       "lang": [
         "pt-BR"
       ],
-      "frequency": "once"
+      "from": "2026-12-01",
+      "to": "2026-12-17",
+      "frequency": "daily"
     },
     {
       "id": "pop_attract_hi",
@@ -94,7 +102,9 @@
       "lang": [
         "hi"
       ],
-      "frequency": "once"
+      "from": "2026-12-01",
+      "to": "2026-12-17",
+      "frequency": "daily"
     },
     {
       "id": "inl_gift_en",
@@ -194,7 +204,9 @@
       "lang": [
         "en"
       ],
-      "frequency": "once"
+      "from": "2027-01-08",
+      "to": "2027-01-22",
+      "frequency": "daily"
     },
     {
       "id": "pop_depth_ru",
@@ -204,7 +216,9 @@
       "lang": [
         "ru"
       ],
-      "frequency": "once"
+      "from": "2027-01-08",
+      "to": "2027-01-22",
+      "frequency": "daily"
     },
     {
       "id": "pop_depth_es",
@@ -214,7 +228,9 @@
       "lang": [
         "es"
       ],
-      "frequency": "once"
+      "from": "2027-01-08",
+      "to": "2027-01-22",
+      "frequency": "daily"
     },
     {
       "id": "pop_depth_pt-BR",
@@ -224,7 +240,9 @@
       "lang": [
         "pt-BR"
       ],
-      "frequency": "once"
+      "from": "2027-01-08",
+      "to": "2027-01-22",
+      "frequency": "daily"
     },
     {
       "id": "pop_depth_hi",
@@ -234,7 +252,9 @@
       "lang": [
         "hi"
       ],
-      "frequency": "once"
+      "from": "2027-01-08",
+      "to": "2027-01-22",
+      "frequency": "daily"
     },
     {
       "id": "pop_year2027_en",
