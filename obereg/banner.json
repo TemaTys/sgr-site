@@ -47,66 +47,6 @@
       ]
     },
     {
-      "id": "pop_attract_en",
-      "type": "popup",
-      "image": "https://tysiatskii.com/obereg/img/pop_attract_en.webp",
-      "link": "https://obereg.app/?src=app&b=pop_attract&lang=en",
-      "lang": [
-        "en"
-      ],
-      "from": "2026-12-01",
-      "to": "2026-12-17",
-      "frequency": "daily"
-    },
-    {
-      "id": "pop_attract_ru",
-      "type": "popup",
-      "image": "https://tysiatskii.com/obereg/img/pop_attract_ru.webp",
-      "link": "https://obereg.app/?src=app&b=pop_attract&lang=ru",
-      "lang": [
-        "ru"
-      ],
-      "from": "2026-12-01",
-      "to": "2026-12-17",
-      "frequency": "daily"
-    },
-    {
-      "id": "pop_attract_es",
-      "type": "popup",
-      "image": "https://tysiatskii.com/obereg/img/pop_attract_es.webp",
-      "link": "https://obereg.app/?src=app&b=pop_attract&lang=es",
-      "lang": [
-        "es"
-      ],
-      "from": "2026-12-01",
-      "to": "2026-12-17",
-      "frequency": "daily"
-    },
-    {
-      "id": "pop_attract_pt-BR",
-      "type": "popup",
-      "image": "https://tysiatskii.com/obereg/img/pop_attract_pt-BR.webp",
-      "link": "https://obereg.app/?src=app&b=pop_attract&lang=pt-BR",
-      "lang": [
-        "pt-BR"
-      ],
-      "from": "2026-12-01",
-      "to": "2026-12-17",
-      "frequency": "daily"
-    },
-    {
-      "id": "pop_attract_hi",
-      "type": "popup",
-      "image": "https://tysiatskii.com/obereg/img/pop_attract_hi.webp",
-      "link": "https://obereg.app/?src=app&b=pop_attract&lang=hi",
-      "lang": [
-        "hi"
-      ],
-      "from": "2026-12-01",
-      "to": "2026-12-17",
-      "frequency": "daily"
-    },
-    {
       "id": "inl_gift_en",
       "type": "inline",
       "image": "https://tysiatskii.com/obereg/img/inl_gift_en.webp",
@@ -197,124 +137,688 @@
       ]
     },
     {
-      "id": "pop_depth_en",
+      "id": "pop_attract_1217_en",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_en.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=en",
+      "lang": [
+        "en"
+      ],
+      "from": "2026-12-17",
+      "to": "2026-12-18",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_1217_ru",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_ru.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=ru",
+      "lang": [
+        "ru"
+      ],
+      "from": "2026-12-17",
+      "to": "2026-12-18",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_1217_es",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_es.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=es",
+      "lang": [
+        "es"
+      ],
+      "from": "2026-12-17",
+      "to": "2026-12-18",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_1217_pt-BR",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_pt-BR.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=pt-BR",
+      "lang": [
+        "pt-BR"
+      ],
+      "from": "2026-12-17",
+      "to": "2026-12-18",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_1217_hi",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_hi.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=hi",
+      "lang": [
+        "hi"
+      ],
+      "from": "2026-12-17",
+      "to": "2026-12-18",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_1220_en",
       "type": "popup",
       "image": "https://tysiatskii.com/obereg/img/pop_depth_en.webp",
       "link": "https://obereg.app/?src=app&b=pop_depth&lang=en",
       "lang": [
         "en"
       ],
-      "from": "2027-01-08",
-      "to": "2027-01-22",
-      "frequency": "daily"
+      "from": "2026-12-20",
+      "to": "2026-12-21",
+      "frequency": "once"
     },
     {
-      "id": "pop_depth_ru",
+      "id": "pop_depth_1220_ru",
       "type": "popup",
       "image": "https://tysiatskii.com/obereg/img/pop_depth_ru.webp",
       "link": "https://obereg.app/?src=app&b=pop_depth&lang=ru",
       "lang": [
         "ru"
       ],
-      "from": "2027-01-08",
-      "to": "2027-01-22",
-      "frequency": "daily"
+      "from": "2026-12-20",
+      "to": "2026-12-21",
+      "frequency": "once"
     },
     {
-      "id": "pop_depth_es",
+      "id": "pop_depth_1220_es",
       "type": "popup",
       "image": "https://tysiatskii.com/obereg/img/pop_depth_es.webp",
       "link": "https://obereg.app/?src=app&b=pop_depth&lang=es",
       "lang": [
         "es"
       ],
-      "from": "2027-01-08",
-      "to": "2027-01-22",
-      "frequency": "daily"
+      "from": "2026-12-20",
+      "to": "2026-12-21",
+      "frequency": "once"
     },
     {
-      "id": "pop_depth_pt-BR",
+      "id": "pop_depth_1220_pt-BR",
       "type": "popup",
       "image": "https://tysiatskii.com/obereg/img/pop_depth_pt-BR.webp",
       "link": "https://obereg.app/?src=app&b=pop_depth&lang=pt-BR",
       "lang": [
         "pt-BR"
       ],
-      "from": "2027-01-08",
-      "to": "2027-01-22",
-      "frequency": "daily"
+      "from": "2026-12-20",
+      "to": "2026-12-21",
+      "frequency": "once"
     },
     {
-      "id": "pop_depth_hi",
+      "id": "pop_depth_1220_hi",
       "type": "popup",
       "image": "https://tysiatskii.com/obereg/img/pop_depth_hi.webp",
       "link": "https://obereg.app/?src=app&b=pop_depth&lang=hi",
       "lang": [
         "hi"
       ],
-      "from": "2027-01-08",
-      "to": "2027-01-22",
-      "frequency": "daily"
+      "from": "2026-12-20",
+      "to": "2026-12-21",
+      "frequency": "once"
     },
     {
-      "id": "pop_year2027_en",
+      "id": "pop_attract_1222_en",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_en.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=en",
+      "lang": [
+        "en"
+      ],
+      "from": "2026-12-22",
+      "to": "2026-12-22",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_1222_ru",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_ru.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=ru",
+      "lang": [
+        "ru"
+      ],
+      "from": "2026-12-22",
+      "to": "2026-12-22",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_1222_es",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_es.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=es",
+      "lang": [
+        "es"
+      ],
+      "from": "2026-12-22",
+      "to": "2026-12-22",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_1222_pt-BR",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_pt-BR.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=pt-BR",
+      "lang": [
+        "pt-BR"
+      ],
+      "from": "2026-12-22",
+      "to": "2026-12-22",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_1222_hi",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_hi.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=hi",
+      "lang": [
+        "hi"
+      ],
+      "from": "2026-12-22",
+      "to": "2026-12-22",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_1224_en",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_en.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=en",
+      "lang": [
+        "en"
+      ],
+      "from": "2026-12-24",
+      "to": "2026-12-24",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_1224_ru",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_ru.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=ru",
+      "lang": [
+        "ru"
+      ],
+      "from": "2026-12-24",
+      "to": "2026-12-24",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_1224_es",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_es.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=es",
+      "lang": [
+        "es"
+      ],
+      "from": "2026-12-24",
+      "to": "2026-12-24",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_1224_pt-BR",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_pt-BR.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=pt-BR",
+      "lang": [
+        "pt-BR"
+      ],
+      "from": "2026-12-24",
+      "to": "2026-12-24",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_1224_hi",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_hi.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=hi",
+      "lang": [
+        "hi"
+      ],
+      "from": "2026-12-24",
+      "to": "2026-12-24",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_1225_ru",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_ru.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=ru",
+      "lang": [
+        "ru"
+      ],
+      "from": "2026-12-25",
+      "to": "2026-12-25",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_1225_hi",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_hi.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=hi",
+      "lang": [
+        "hi"
+      ],
+      "from": "2026-12-25",
+      "to": "2026-12-25",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_year2027_1226_en",
       "type": "popup",
       "image": "https://tysiatskii.com/obereg/img/pop_year2027_en.webp",
       "link": "https://obereg.app/?src=app&b=pop_year2027&lang=en",
       "lang": [
         "en"
       ],
-      "from": "2026-12-18",
-      "to": "2027-01-07",
-      "frequency": "daily"
+      "from": "2026-12-26",
+      "to": "2026-12-28",
+      "frequency": "once"
     },
     {
-      "id": "pop_year2027_ru",
+      "id": "pop_year2027_1226_ru",
       "type": "popup",
       "image": "https://tysiatskii.com/obereg/img/pop_year2027_ru.webp",
       "link": "https://obereg.app/?src=app&b=pop_year2027&lang=ru",
       "lang": [
         "ru"
       ],
-      "from": "2026-12-18",
-      "to": "2027-01-07",
-      "frequency": "daily"
+      "from": "2026-12-26",
+      "to": "2026-12-28",
+      "frequency": "once"
     },
     {
-      "id": "pop_year2027_es",
+      "id": "pop_year2027_1226_es",
       "type": "popup",
       "image": "https://tysiatskii.com/obereg/img/pop_year2027_es.webp",
       "link": "https://obereg.app/?src=app&b=pop_year2027&lang=es",
       "lang": [
         "es"
       ],
-      "from": "2026-12-18",
-      "to": "2027-01-07",
-      "frequency": "daily"
+      "from": "2026-12-26",
+      "to": "2026-12-28",
+      "frequency": "once"
     },
     {
-      "id": "pop_year2027_pt-BR",
+      "id": "pop_year2027_1226_pt-BR",
       "type": "popup",
       "image": "https://tysiatskii.com/obereg/img/pop_year2027_pt-BR.webp",
       "link": "https://obereg.app/?src=app&b=pop_year2027&lang=pt-BR",
       "lang": [
         "pt-BR"
       ],
-      "from": "2026-12-18",
-      "to": "2027-01-07",
-      "frequency": "daily"
+      "from": "2026-12-26",
+      "to": "2026-12-28",
+      "frequency": "once"
     },
     {
-      "id": "pop_year2027_hi",
+      "id": "pop_year2027_1226_hi",
       "type": "popup",
       "image": "https://tysiatskii.com/obereg/img/pop_year2027_hi.webp",
       "link": "https://obereg.app/?src=app&b=pop_year2027&lang=hi",
       "lang": [
         "hi"
       ],
-      "from": "2026-12-18",
+      "from": "2026-12-26",
+      "to": "2026-12-28",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_1229_en",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_en.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=en",
+      "lang": [
+        "en"
+      ],
+      "from": "2026-12-29",
+      "to": "2026-12-30",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_1229_ru",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_ru.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=ru",
+      "lang": [
+        "ru"
+      ],
+      "from": "2026-12-29",
+      "to": "2026-12-30",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_1229_es",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_es.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=es",
+      "lang": [
+        "es"
+      ],
+      "from": "2026-12-29",
+      "to": "2026-12-30",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_1229_pt-BR",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_pt-BR.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=pt-BR",
+      "lang": [
+        "pt-BR"
+      ],
+      "from": "2026-12-29",
+      "to": "2026-12-30",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_1229_hi",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_hi.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=hi",
+      "lang": [
+        "hi"
+      ],
+      "from": "2026-12-29",
+      "to": "2026-12-30",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_year2027_1231_en",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_year2027_en.webp",
+      "link": "https://obereg.app/?src=app&b=pop_year2027&lang=en",
+      "lang": [
+        "en"
+      ],
+      "from": "2026-12-31",
+      "to": "2027-01-02",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_year2027_1231_ru",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_year2027_ru.webp",
+      "link": "https://obereg.app/?src=app&b=pop_year2027&lang=ru",
+      "lang": [
+        "ru"
+      ],
+      "from": "2026-12-31",
+      "to": "2027-01-02",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_year2027_1231_es",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_year2027_es.webp",
+      "link": "https://obereg.app/?src=app&b=pop_year2027&lang=es",
+      "lang": [
+        "es"
+      ],
+      "from": "2026-12-31",
+      "to": "2027-01-02",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_year2027_1231_pt-BR",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_year2027_pt-BR.webp",
+      "link": "https://obereg.app/?src=app&b=pop_year2027&lang=pt-BR",
+      "lang": [
+        "pt-BR"
+      ],
+      "from": "2026-12-31",
+      "to": "2027-01-02",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_year2027_1231_hi",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_year2027_hi.webp",
+      "link": "https://obereg.app/?src=app&b=pop_year2027&lang=hi",
+      "lang": [
+        "hi"
+      ],
+      "from": "2026-12-31",
+      "to": "2027-01-02",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_0106_en",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_en.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=en",
+      "lang": [
+        "en"
+      ],
+      "from": "2027-01-06",
       "to": "2027-01-07",
-      "frequency": "daily"
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_0106_ru",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_ru.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=ru",
+      "lang": [
+        "ru"
+      ],
+      "from": "2027-01-06",
+      "to": "2027-01-07",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_0106_es",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_es.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=es",
+      "lang": [
+        "es"
+      ],
+      "from": "2027-01-06",
+      "to": "2027-01-07",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_0106_pt-BR",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_pt-BR.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=pt-BR",
+      "lang": [
+        "pt-BR"
+      ],
+      "from": "2027-01-06",
+      "to": "2027-01-07",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_0106_hi",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_hi.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=hi",
+      "lang": [
+        "hi"
+      ],
+      "from": "2027-01-06",
+      "to": "2027-01-07",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_0112_en",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_en.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=en",
+      "lang": [
+        "en"
+      ],
+      "from": "2027-01-12",
+      "to": "2027-01-14",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_0112_ru",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_ru.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=ru",
+      "lang": [
+        "ru"
+      ],
+      "from": "2027-01-12",
+      "to": "2027-01-14",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_0112_es",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_es.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=es",
+      "lang": [
+        "es"
+      ],
+      "from": "2027-01-12",
+      "to": "2027-01-14",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_0112_pt-BR",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_pt-BR.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=pt-BR",
+      "lang": [
+        "pt-BR"
+      ],
+      "from": "2027-01-12",
+      "to": "2027-01-14",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_0112_hi",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_hi.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=hi",
+      "lang": [
+        "hi"
+      ],
+      "from": "2027-01-12",
+      "to": "2027-01-14",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_0120_en",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_en.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=en",
+      "lang": [
+        "en"
+      ],
+      "from": "2027-01-20",
+      "to": "2027-01-22",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_0120_ru",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_ru.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=ru",
+      "lang": [
+        "ru"
+      ],
+      "from": "2027-01-20",
+      "to": "2027-01-22",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_0120_es",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_es.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=es",
+      "lang": [
+        "es"
+      ],
+      "from": "2027-01-20",
+      "to": "2027-01-22",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_0120_pt-BR",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_pt-BR.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=pt-BR",
+      "lang": [
+        "pt-BR"
+      ],
+      "from": "2027-01-20",
+      "to": "2027-01-22",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_attract_0120_hi",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_attract_hi.webp",
+      "link": "https://obereg.app/?src=app&b=pop_attract&lang=hi",
+      "lang": [
+        "hi"
+      ],
+      "from": "2027-01-20",
+      "to": "2027-01-22",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_0128_en",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_en.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=en",
+      "lang": [
+        "en"
+      ],
+      "from": "2027-01-28",
+      "to": "2027-01-31",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_0128_ru",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_ru.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=ru",
+      "lang": [
+        "ru"
+      ],
+      "from": "2027-01-28",
+      "to": "2027-01-31",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_0128_es",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_es.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=es",
+      "lang": [
+        "es"
+      ],
+      "from": "2027-01-28",
+      "to": "2027-01-31",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_0128_pt-BR",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_pt-BR.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=pt-BR",
+      "lang": [
+        "pt-BR"
+      ],
+      "from": "2027-01-28",
+      "to": "2027-01-31",
+      "frequency": "once"
+    },
+    {
+      "id": "pop_depth_0128_hi",
+      "type": "popup",
+      "image": "https://tysiatskii.com/obereg/img/pop_depth_hi.webp",
+      "link": "https://obereg.app/?src=app&b=pop_depth&lang=hi",
+      "lang": [
+        "hi"
+      ],
+      "from": "2027-01-28",
+      "to": "2027-01-31",
+      "frequency": "once"
     }
   ]
 }
