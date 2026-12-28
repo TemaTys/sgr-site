@@ -43,6 +43,8 @@
       checks: 'Проверки',
       passed: 'Пройдены',
       flagged: 'Есть замечания',
+      sgr2Same: 'направление сохранено',
+      sgr2Title: 'Пересчёт SGR 2 на том же периоде, 95% ДИ',
       empty: 'Нет строк по выбранному фильтру.',
       summary: function (shown, total) {
         return 'Показано ' + shown + ' из ' + total + ' строк · сортировка по свежести';
@@ -62,6 +64,8 @@
       checks: 'Checks',
       passed: 'Passed',
       flagged: 'Flagged',
+      sgr2Same: 'direction kept',
+      sgr2Title: 'SGR 2 re-estimate on the same period, 95% CI',
       empty: 'No rows match this filter.',
       summary: function (shown, total) {
         return 'Showing ' + shown + ' of ' + total + ' rows · sorted by freshness';
@@ -233,7 +237,24 @@
     if (r.k_cities) {
       cities = '<span class="row-sub">' + (lang === 'en' ? 'k = ' : 'k = ') + r.k_cities + (r.contributions ? ' · ' + escapeHtml(r.contributions) : '') + '</span>';
     }
-    return '<span class="' + sign + '">' + escapeHtml(main) + '</span>' + secondary + cities;
+    return '<span class="' + sign + '">' + escapeHtml(main) + '</span>' + secondary + cities + sgr2Html(r);
+  }
+
+  // SGR 2: the same signal re-estimated with the new method, in natural units
+  function sgr2Html(r) {
+    var q = r.sgr2;
+    if (!q || typeof q.effect !== 'number') return '';
+    var unit = q.unit === 'sd' ? ' SD' : '%';
+    var digits = 2;
+    var value = (q.effect < 0 ? '−' : '+') + Math.abs(q.effect).toFixed(digits) + unit;
+    var title = STR.sgr2Title + ' [' + signed(q.low, digits) + ', ' + signed(q.high, digits) + ']';
+    var same = q.same_sign ? ' · ' + STR.sgr2Same + ' ✓' : '';
+    return '<span class="row-sub row-sub--sgr2' + (q.same_sign ? ' is-same' : '') + '" title="' + escapeAttr(title) + '">SGR 2: ' + escapeHtml(value) + escapeHtml(same) + '</span>';
+  }
+
+  function signed(v, digits) {
+    if (typeof v !== 'number') return '—';
+    return (v < 0 ? '−' : '') + Math.abs(v).toFixed(digits);
   }
 
   function fmtNum(v, digits) {

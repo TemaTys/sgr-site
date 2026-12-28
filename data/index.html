@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Данные — таблица находок SGR по лунным волнам и фазам | Артём Тысяцкий</title>
-<meta name="description" content="Полная таблица находок SGR: 218 строк из трёх источников — кросс-город, одиночная база NYC и Google Trends. Окно лунной волны/фазы, показатель, размер эффекта, TIER, эпоха, источник. Фильтр по триггерам.">
+<title>Данные — таблицы сигналов SGR 2 и SGR 1.1 по лунному циклу | Артём Тысяцкий</title>
+<meta name="description" content="Две таблицы: 184 сигнала SGR 2 по шестнадцати состояниям лунного цикла (города, служба 911, скорая помощь, поисковые запросы, сон) и полная таблица SGR 1.1 — 218 находок, 206 из которых сохранили направление при новом методе.">
 <link rel="canonical" href="https://tysiatskii.com/data">
 <link rel="alternate" hreflang="ru" href="https://tysiatskii.com/data">
 <link rel="alternate" hreflang="en" href="https://tysiatskii.com/en/data">
 <link rel="alternate" hreflang="x-default" href="https://tysiatskii.com/data">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Данные — таблица находок SGR по лунным волнам и фазам | Артём Тысяцкий">
-<meta property="og:description" content="Полная таблица находок SGR: 218 строк из трёх источников — кросс-город, одиночная база NYC и Google Trends. Окно лунной волны/фазы, показатель, размер эффекта, TIER, эпоха, источник. Фильтр по триггерам.">
+<meta property="og:title" content="Данные — таблицы сигналов SGR 2 и SGR 1.1 по лунному циклу | Артём Тысяцкий">
+<meta property="og:description" content="Две таблицы: 184 сигнала SGR 2 по шестнадцати состояниям лунного цикла (города, служба 911, скорая помощь, поисковые запросы, сон) и полная таблица SGR 1.1 — 218 находок, 206 из которых сохранили направление при новом методе.">
 <meta property="og:url" content="https://tysiatskii.com/data">
 <meta property="og:image" content="https://tysiatskii.com/assets/img/og-cover.png">
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Данные — таблица находок SGR по лунным волнам и фазам | Артём Тысяцкий">
-<meta name="twitter:description" content="Полная таблица находок SGR: 218 строк из трёх источников — кросс-город, одиночная база NYC и Google Trends. Окно лунной волны/фазы, показатель, размер эффекта, TIER, эпоха, источник. Фильтр по триггерам.">
+<meta name="twitter:title" content="Данные — таблицы сигналов SGR 2 и SGR 1.1 по лунному циклу | Артём Тысяцкий">
+<meta name="twitter:description" content="Две таблицы: 184 сигнала SGR 2 по шестнадцати состояниям лунного цикла (города, служба 911, скорая помощь, поисковые запросы, сон) и полная таблица SGR 1.1 — 218 находок, 206 из которых сохранили направление при новом методе.">
 <meta name="twitter:image" content="https://tysiatskii.com/assets/img/og-cover.png">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -28,7 +28,8 @@
 <link rel="stylesheet" href="../assets/css/tokens.css">
 <link rel="stylesheet" href="../assets/css/base.css">
 <link rel="stylesheet" href="../assets/css/main.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Таблица находок SGR — окна лунных волн/фаз × эффекты преступности, EMS, здоровья и поискового поведения", "description": "Полная таблица находок SGR (218 строк): кросс-городской мета-анализ, одиночная база NYC 911/EMS и расширяющийся блок Google Trends, с окном лунной волны/фазы, показателем, размером эффекта (Hedges' g, bootstrap 95% ДИ), TIER-уровнем, эпохой и статусом проверок. Фильтруется по 13 триггерам, сортируется по свежести.", "url": "https://tysiatskii.com/data", "temporalCoverage": "2001-01-01/2025-12-31", "variableMeasured": ["Агрессия 911", "Акушерство", "Беспорядки 911", "Велнес", "Взлом 911", "Грабежи", "ДТП", "ДТП 911", "Дыхание", "Живот", "Задержание 911", "Защитный ордер 911", "Имущественные преступления", "Кардиология", "Кардиология 911", "Конфликты 911", "Кража 911", "Кровотечение", "Кровотечение 911", "Насилие", "Неврология", "Ночная жизнь", "Оружие 911", "Отношения", "Патруль 911", "Пожар 911", "Покупки/Финансы", "Помощь 911", "Потеря сознания", "Преступления 911", "Прочее", "Психиатрия", "Психиатрия 911", "Психика", "Расследование 911", "Сигнализация 911", "Скорая", "Скорая 911", "Сон", "Сосуды", "Травмы", "Травмы 911", "Угоны автотранспорта", "Угроза 911", "Физиология"], "creator": {"@type": "Person", "@id": "https://tysiatskii.com/#person", "name": "Artem Tysiatskii"}, "license": "https://creativecommons.org/licenses/by/4.0/", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://tysiatskii.com/assets/data/table.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://github.com/TemaTys/seleno-gravitational-rhythm/blob/main/outputs/verdicts/sgr_meta_family.csv"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://github.com/TemaTys/seleno-gravitational-rhythm/blob/main/outputs/verdicts/sgr_single_verdict_signals.csv"}], "identifier": "https://doi.org/10.5281/zenodo.20518660"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Таблица находок SGR — окна лунных волн/фаз × эффекты преступности, EMS, здоровья и поискового поведения", "description": "Полная таблица находок SGR (218 строк): кросс-городской мета-анализ, одиночная база NYC 911/EMS и расширяющийся блок Google Trends, с окном лунной волны/фазы, показателем, размером эффекта (Hedges' g, bootstrap 95% ДИ), TIER-уровнем, эпохой и статусом проверок. Фильтруется по 13 триггерам, сортируется по свежести.", "url": "https://tysiatskii.com/data", "temporalCoverage": "2001-01-01/2025-12-31", "variableMeasured": ["Агрессия 911", "Акушерство", "Беспорядки 911", "Велнес", "Взлом 911", "Грабежи", "ДТП", "ДТП 911", "Дыхание", "Живот", "Задержание 911", "Защитный ордер 911", "Имущественные преступления", "Кардиология", "Кардиология 911", "Конфликты 911", "Кража 911", "Кровотечение", "Кровотечение 911", "Насилие", "Неврология", "Ночная жизнь", "Оружие 911", "Отношения", "Патруль 911", "Пожар 911", "Покупки/Финансы", "Помощь 911", "Потеря сознания", "Преступления 911", "Прочее", "Психиатрия", "Психиатрия 911", "Психика", "Расследование 911", "Сигнализация 911", "Скорая", "Скорая 911", "Сон", "Сосуды", "Травмы", "Травмы 911", "Угоны автотранспорта", "Угроза 911", "Физиология"], "creator": {"@type": "Person", "@id": "https://tysiatskii.com/#person", "name": "Artem Tysiatskii"}, "license": "https://creativecommons.org/licenses/by/4.0/", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://tysiatskii.com/assets/data/table.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://github.com/TemaTys/seleno-gravitational-rhythm/blob/v1.1.0/outputs/verdicts/sgr_meta_family.csv"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://github.com/TemaTys/seleno-gravitational-rhythm/blob/v1.1.0/outputs/verdicts/sgr_single_verdict_signals.csv"}], "identifier": "https://doi.org/10.5281/zenodo.20691966"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Сигналы SGR 2 по шестнадцати состояниям лунного цикла", "description": "184 сигнала SGR 2: сводные оценки по городам, служба 911 и скорая помощь Нью-Йорка, поисковые запросы и сон. Для каждого сигнала — состояние цикла (двенадцать окон и четыре промежутка), показатель, эффект в процентах, SD или минутах, 95 % доверительный интервал, p-значение и оценки по двум периодам.", "url": "https://tysiatskii.com/data#sgr2", "inLanguage": "ru", "temporalCoverage": "1979/2026", "creator": {"@type": "Person", "@id": "https://tysiatskii.com/#person", "name": "Artem Tysiatskii"}, "license": "https://creativecommons.org/licenses/by/4.0/", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://tysiatskii.com/assets/data/sgr2.json"}], "isBasedOn": "https://github.com/TemaTys/seleno-gravitational-rhythm", "identifier": "https://doi.org/10.5281/zenodo.20518660"}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -49,6 +50,7 @@
     <nav class="main-nav" aria-label="Primary">
       <ul class="main-nav__list">
           <li><a href="../index.html">Главная</a></li>
+          <li><a class="nav-new" href="../sgr2/index.html">SGR 2</a></li>
           <li><a href="../hypothesis/index.html">Гипотеза и статья</a></li>
           <li><a href="../data/index.html" aria-current="page">Данные</a></li>
           <li><a href="../faq/index.html">FAQ</a></li>
@@ -69,12 +71,73 @@
 <section class="section section--tight">
   <div class="wrap wrap--prose">
     <span class="eyebrow">Data</span>
-    <h1>Таблица находок: лунные волны и фазы × эффекты</h1>
-    <p class="hero__lede" style="margin-top:var(--space-4)">Все 218 строк из трёх источников: кросс-городской мета-анализ (5 мегаполисов США), одиночная база NYC 911/EMS и блок Google Trends — этот срез поискового поведения ещё расширяется, новые запросы добавляются по мере тестирования. Таблица включает все находки без отсеивания: строки, не прошедшие часть проверок (перестановочный тест, плацебо-ресэмплинг, 95% ДИ пересекает ноль), помечены значком, а не скрыты.</p>
+    <h1>Таблицы сигналов SGR: шестнадцать состояний лунного цикла</h1>
+    <p class="hero__lede" style="margin-top:var(--space-4)">Здесь две таблицы. Первая — сигналы SGR 2: 184 строки по шестнадцати состояниям цикла, в процентах от обычного дня. Вторая — полная таблица первой части, SGR 1.1: все 218 находок, и у каждой теперь есть оценка новым методом — 206 из 218 сохранили направление.</p>
+    <p class="btn-row" style="margin-top:var(--space-6)">
+      <a class="btn btn--primary" href="#sgr2">Сигналы SGR 2</a>
+      <a class="btn btn--outline" href="#sgr11">Таблица SGR 1.1</a>
+    </p>
   </div>
 </section>
-<section class="section section--tight" style="padding-top:0">
+<section class="section section--tight section-anchor" id="sgr2" style="padding-top:0">
   <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">SGR 2 &middot; 2026</span>
+      <h2>Сигналы SGR 2 по состояниям цикла</h2>
+      <p>Двенадцать окон и четыре промежутка между ними. Выберите состояние цикла или источник — таблица покажет, какие показатели в эти дни выше или ниже обычного.</p>
+    </div>
+    <div class="filter-bar" data-sgr2-filters></div>
+    <p class="table-summary" data-sgr2-summary></p>
+    <div class="table-scroll table-scroll--box">
+      <table class="data-table data-table--sgr2" data-sgr2-table data-src="../assets/data/sgr2.json">
+        <caption>Сигналы SGR 2 — 184 строки из assets/data/sgr2.json: города, служба 911 и скорая помощь Нью-Йорка, поисковые запросы, сон.</caption>
+        <thead>
+          <tr>
+        <th>Состояние</th>
+        <th>Показатель</th>
+        <th>Семейство</th>
+        <th>Эффект (95 % ДИ)</th>
+        <th>Периоды и ряды</th>
+        <th>Источник</th>
+          </tr>
+        </thead>
+        <tbody data-sgr2-tbody>
+          <tr><td colspan="6" class="data-table__empty">Загрузка…</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card-grid" style="margin-top:var(--space-10)">
+      <div class="card">
+        <h3>Как отобраны строки</h3>
+        <p>Для службы 911, скорой помощи и поисковых запросов в таблицу входят сигналы с одним направлением в обоих периодах — до марта 2020 года и с июля 2021 года — и p < 0,05 на полном ряду. Для городов и сна — оценки с p < 0,05.</p>
+      </div>
+      <div class="card">
+        <h3>Как читать эффект</h3>
+        <p>Для событий эффект — процент от среднего суточного числа в те же дни недели того же месяца. Для поисковых запросов — стандартные отклонения очищенного индекса (SD), для сна — минуты. Колонка «Периоды и ряды» показывает оценки по двум периодам либо число рядов с тем же знаком.</p>
+      </div>
+      <div class="card">
+        <h3>Полные данные</h3>
+        <p>Все 5 024 оценки — 314 показателей × 16 состояний — опубликованы в файле <code>results/table.json</code> репозитория вместе с кодом расчёта.</p>
+        <p class="note" style="margin-top:var(--space-4)"><a href="../assets/data/sgr2.json">assets/data/sgr2.json</a> &middot; <a href="https://github.com/TemaTys/seleno-gravitational-rhythm/tree/main/results">results на GitHub</a> &middot; <a href="../sgr2/index.html">Статья SGR 2</a></p>
+      </div>
+    </div>
+    <figure class="figure-card" style="margin-top:var(--space-10)">
+      <a href="../assets/img/sgr2/fig4_windows_ru.png"><img src="../assets/img/sgr2/fig4_windows_ru.png" alt="Карта цикла по шести видам событий" width="2115" height="1066" loading="lazy"></a>
+      <figcaption>Карта цикла по шести видам событий: каждое из 16 состояний относительно остальных дней, % от среднего дня.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="section section--tight section-anchor" id="sgr11" style="background:var(--color-surface-2);border-top:1px solid var(--color-divider);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">SGR 1.1 &middot; первая часть</span>
+      <h2>Таблица находок SGR 1.1: лунные волны и фазы × эффекты</h2>
+    </div>
+    <p class="table-lede">Все 218 строк из трёх источников: кросс-городской мета-анализ (5 мегаполисов США), одиночная база NYC 911/EMS и блок Google Trends — этот срез поискового поведения ещё расширяется, новые запросы добавляются по мере тестирования. Таблица включает все находки без отсеивания: строки, не прошедшие часть проверок (перестановочный тест, плацебо-ресэмплинг, 95% ДИ пересекает ноль), помечены значком, а не скрыты.</p>
+    <div class="voice-block voice-block--results" style="max-width:78ch;margin-bottom:var(--space-8)">
+      <span class="voice-block__label">SGR 2</span>
+      <p style="margin-top:0">В SGR 2 каждая строка пересчитана новым методом на том же периоде: 206 из 218 сохранили направление. Новая оценка показана второй строкой в колонке эффекта.</p>
+    </div>
     <div class="filter-bar" data-sgr-filters></div>
     <p class="table-summary" data-sgr-summary></p>
     <div class="table-scroll">
@@ -99,8 +162,8 @@
     </div>
     <div class="card" style="margin-top:var(--space-10)">
       <h3>Как устроена таблица</h3>
-      <p>Таблица рендерится на клиенте из <code>assets/data/table.json</code> (218 записей, поля описаны в самом файле) — без серверной части. Данные не отсеиваются: строки, не прошедшие часть проверок (перестановочный тест, плацебо-ресэмплинг или 95% ДИ, пересекающий ноль), остаются в таблице и помечаются значком «Есть замечания» с указанием причины при наведении. Сортировка по умолчанию — по свежести добавления: сначала новые находки Google Trends, затем исходный набор кросс-города и одиночной базы.</p>
-      <p class="note" style="margin-top:var(--space-4)"><a href="../assets/data/table.json">assets/data/table.json</a> &middot; <a href="https://github.com/TemaTys/seleno-gravitational-rhythm">Полный репозиторий SGR</a></p>
+      <p>Таблица рендерится на клиенте из <code>assets/data/table.json</code> (218 записей, поля описаны в самом файле) — без серверной части. Данные не отсеиваются: строки, не прошедшие часть проверок (перестановочный тест, плацебо-ресэмплинг или 95% ДИ, пересекающий ноль), остаются в таблице и помечаются значком «Есть замечания» с указанием причины при наведении. Сортировка по умолчанию — по свежести добавления: сначала новые находки Google Trends, затем исходный набор кросс-города и одиночной базы. Строка «SGR 2» в колонке эффекта — пересчёт того же сигнала новым методом на том же периоде, в процентах или SD.</p>
+      <p class="note" style="margin-top:var(--space-4)"><a href="../assets/data/table.json">assets/data/table.json</a> &middot; <a href="https://github.com/TemaTys/seleno-gravitational-rhythm">Полный репозиторий SGR</a> &middot; <a href="https://github.com/TemaTys/seleno-gravitational-rhythm/tree/v1.1.0/outputs/verdicts">Исходные таблицы SGR 1.1 (v1.1.0)</a></p>
     </div>
   </div>
 </section>
@@ -121,5 +184,6 @@
 </footer>
 <script src="../assets/js/main.js"></script>
 <script src="../assets/js/data-table.js"></script>
+<script src="../assets/js/sgr2-table.js"></script>
 </body>
 </html>

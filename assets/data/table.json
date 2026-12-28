@@ -29,7 +29,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.3611,
+      "low": -0.1239,
+      "high": 0.8461,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_154",
@@ -61,7 +68,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.283,
+      "low": -0.5104,
+      "high": -0.0556,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_153",
@@ -93,7 +107,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.2896,
+      "low": -0.0312,
+      "high": 0.6104,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_155",
@@ -125,7 +146,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.2522,
+      "low": -0.3772,
+      "high": -0.1272,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_157",
@@ -157,7 +185,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.3346,
+      "low": 0.1282,
+      "high": 0.541,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_156",
@@ -189,7 +224,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1766,
+      "low": -0.0757,
+      "high": 0.4289,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_159",
@@ -221,7 +263,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.5329,
+      "low": -0.0417,
+      "high": 1.1076,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_165",
@@ -255,7 +304,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.2674,
+      "low": -0.1898,
+      "high": 0.7246,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_160",
@@ -287,7 +343,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.2162,
+      "low": -0.0889,
+      "high": 0.5213,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_168",
@@ -319,7 +382,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.154,
+      "low": -0.4043,
+      "high": 0.0963,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_166",
@@ -351,7 +421,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1954,
+      "low": -0.0448,
+      "high": 0.4355,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_161",
@@ -383,7 +460,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1278,
+      "low": -0.1246,
+      "high": 0.3803,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_170",
@@ -417,7 +501,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.2974,
+      "low": -0.6025,
+      "high": 0.0076,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_167",
@@ -449,7 +540,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.3334,
+      "low": 0.0753,
+      "high": 0.5915,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_158",
@@ -481,7 +579,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1013,
+      "low": -0.1069,
+      "high": 0.3094,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_164",
@@ -513,7 +618,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.2081,
+      "low": -0.4414,
+      "high": 0.0252,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_162",
@@ -547,7 +659,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1632,
+      "low": -0.0148,
+      "high": 0.3412,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_171",
@@ -579,7 +698,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.2104,
+      "low": 0.0274,
+      "high": 0.3934,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_169",
@@ -613,7 +739,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1725,
+      "low": -0.0087,
+      "high": 0.3538,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_163",
@@ -645,7 +778,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1154,
+      "low": -0.0338,
+      "high": 0.2647,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_175",
@@ -677,7 +817,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.3322,
+      "low": -0.0354,
+      "high": 0.6998,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_184",
@@ -709,7 +856,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.2195,
+      "low": -0.1417,
+      "high": 0.5807,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_182",
@@ -741,7 +895,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.1746,
+      "low": -0.457,
+      "high": 0.1078,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_189",
@@ -776,7 +937,14 @@
     "fail_reasons": [
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.2889,
+      "low": -0.7919,
+      "high": 0.2141,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_186",
@@ -808,7 +976,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.5375,
+      "low": 0.1593,
+      "high": 0.9157,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_181",
@@ -844,7 +1019,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1091,
+      "low": -0.268,
+      "high": 0.4862,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_191",
@@ -876,7 +1058,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.1727,
+      "low": -0.3627,
+      "high": 0.0173,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_188",
@@ -910,7 +1099,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.3897,
+      "low": 0.1173,
+      "high": 0.6621,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_218",
@@ -945,7 +1141,14 @@
     "fail_reasons": [
       "placebo_no",
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.1371,
+      "low": -0.418,
+      "high": 0.1439,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_172",
@@ -981,7 +1184,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.0565,
+      "low": -0.2695,
+      "high": 0.3825,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_173",
@@ -1017,7 +1227,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.3076,
+      "low": -0.0585,
+      "high": 0.6738,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_197",
@@ -1051,7 +1268,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.022,
+      "low": -0.2329,
+      "high": 0.2769,
+      "same_sign": false
+    }
   },
   {
     "id": "gt_179",
@@ -1087,7 +1311,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.171,
+      "low": -0.187,
+      "high": 0.5291,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_198",
@@ -1123,7 +1354,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.111,
+      "low": -0.1982,
+      "high": 0.4202,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_215",
@@ -1159,7 +1397,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.189,
+      "low": -0.0469,
+      "high": 0.425,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_183",
@@ -1194,7 +1439,14 @@
     "fail_reasons": [
       "placebo_no",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.0617,
+      "low": -0.1435,
+      "high": 0.2669,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_208",
@@ -1230,7 +1482,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.146,
+      "low": -0.4397,
+      "high": 0.1477,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_200",
@@ -1264,7 +1523,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "placebo_no"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.2939,
+      "low": 0.0815,
+      "high": 0.5063,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_217",
@@ -1298,7 +1564,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "placebo_no"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1714,
+      "low": 0.0145,
+      "high": 0.3284,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_214",
@@ -1333,7 +1606,14 @@
     "fail_reasons": [
       "placebo_no",
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1037,
+      "low": -0.0967,
+      "high": 0.3041,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_194",
@@ -1367,7 +1647,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "placebo_no"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1296,
+      "low": -0.0078,
+      "high": 0.2671,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_187",
@@ -1403,7 +1690,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1191,
+      "low": -0.2488,
+      "high": 0.4871,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_211",
@@ -1439,7 +1733,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.1293,
+      "low": -0.319,
+      "high": 0.0605,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_201",
@@ -1475,7 +1776,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.0759,
+      "low": -0.2297,
+      "high": 0.0779,
+      "same_sign": false
+    }
   },
   {
     "id": "gt_212",
@@ -1511,7 +1819,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1165,
+      "low": -0.0805,
+      "high": 0.3136,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_203",
@@ -1547,7 +1862,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1781,
+      "low": 0.0302,
+      "high": 0.326,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_210",
@@ -1583,7 +1905,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.1719,
+      "low": -0.3835,
+      "high": 0.0397,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_177",
@@ -1619,7 +1948,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.2002,
+      "low": -0.5577,
+      "high": 0.1573,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_185",
@@ -1655,7 +1991,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.0458,
+      "low": -0.1708,
+      "high": 0.2623,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_205",
@@ -1691,7 +2034,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.0724,
+      "low": -0.2665,
+      "high": 0.1218,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_204",
@@ -1727,7 +2077,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.0473,
+      "low": -0.1914,
+      "high": 0.0968,
+      "same_sign": false
+    }
   },
   {
     "id": "gt_176",
@@ -1763,7 +2120,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1113,
+      "low": -0.0487,
+      "high": 0.2712,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_195",
@@ -1799,7 +2163,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.005,
+      "low": -0.1448,
+      "high": 0.1548,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_178",
@@ -1835,7 +2206,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.0721,
+      "low": -0.3422,
+      "high": 0.1979,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_199",
@@ -1871,7 +2249,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.1183,
+      "low": -0.3625,
+      "high": 0.126,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_207",
@@ -1907,7 +2292,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.0621,
+      "low": -0.2117,
+      "high": 0.0875,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_209",
@@ -1943,7 +2335,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1153,
+      "low": 0.0057,
+      "high": 0.2248,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_216",
@@ -1979,7 +2378,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.027,
+      "low": -0.2112,
+      "high": 0.1572,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_196",
@@ -2015,7 +2421,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.0799,
+      "low": -0.1406,
+      "high": 0.3004,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_213",
@@ -2051,7 +2464,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.045,
+      "low": -0.2021,
+      "high": 0.1121,
+      "same_sign": false
+    }
   },
   {
     "id": "gt_174",
@@ -2087,7 +2507,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.1778,
+      "low": -0.1871,
+      "high": 0.5428,
+      "same_sign": false
+    }
   },
   {
     "id": "gt_180",
@@ -2123,7 +2550,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.0639,
+      "low": -0.1533,
+      "high": 0.2811,
+      "same_sign": false
+    }
   },
   {
     "id": "gt_192",
@@ -2159,7 +2593,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.0705,
+      "low": -0.3021,
+      "high": 0.161,
+      "same_sign": false
+    }
   },
   {
     "id": "gt_193",
@@ -2195,7 +2636,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": -0.041,
+      "low": -0.2277,
+      "high": 0.1458,
+      "same_sign": false
+    }
   },
   {
     "id": "gt_190",
@@ -2231,7 +2679,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.0151,
+      "low": -0.1679,
+      "high": 0.1982,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_206",
@@ -2267,7 +2722,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.0199,
+      "low": -0.203,
+      "high": 0.2428,
+      "same_sign": true
+    }
   },
   {
     "id": "gt_202",
@@ -2303,7 +2765,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "sd",
+      "effect": 0.0062,
+      "low": -0.1745,
+      "high": 0.1869,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_8",
@@ -2335,7 +2804,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -9.5971,
+      "low": -15.4238,
+      "high": -3.7704,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_13",
@@ -2367,7 +2843,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 10.3572,
+      "low": 0.4452,
+      "high": 20.2692,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_12",
@@ -2399,7 +2882,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 4.0127,
+      "low": -0.0152,
+      "high": 8.0405,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_11",
@@ -2431,7 +2921,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -6.7601,
+      "low": -12.6902,
+      "high": -0.8299,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_10",
@@ -2463,7 +2960,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -10.2095,
+      "low": -19.9593,
+      "high": -0.4596,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_15",
@@ -2495,7 +2999,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 8.414,
+      "low": 0.9232,
+      "high": 15.9047,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_6",
@@ -2527,7 +3038,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 18.888,
+      "low": -1.9585,
+      "high": 39.7344,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_18",
@@ -2559,7 +3077,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.0856,
+      "low": -14.6527,
+      "high": 12.4814,
+      "same_sign": false
+    }
   },
   {
     "id": "sd_16",
@@ -2591,7 +3116,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -2.629,
+      "low": -6.9744,
+      "high": 1.7165,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_7",
@@ -2623,7 +3155,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 10.1405,
+      "low": 3.0372,
+      "high": 17.2437,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_9",
@@ -2655,7 +3194,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 1.62,
+      "low": -2.5967,
+      "high": 5.8366,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_14",
@@ -2687,7 +3233,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 4.8264,
+      "low": 0.8433,
+      "high": 8.8095,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_19",
@@ -2719,7 +3272,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 0.8058,
+      "low": -1.835,
+      "high": 3.4466,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_17",
@@ -2751,7 +3311,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 0.8853,
+      "low": -1.2111,
+      "high": 2.9817,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_20",
@@ -2785,7 +3352,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -18.4121,
+      "low": -34.9448,
+      "high": -1.8794,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_21",
@@ -2817,7 +3391,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 12.7023,
+      "low": -0.7443,
+      "high": 26.1488,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_26",
@@ -2849,7 +3430,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 16.363,
+      "low": 2.7155,
+      "high": 30.0106,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_28",
@@ -2881,7 +3469,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 8.5153,
+      "low": -0.462,
+      "high": 17.4927,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_36",
@@ -2913,7 +3508,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -19.5286,
+      "low": -41.7876,
+      "high": 2.7304,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_29",
@@ -2947,7 +3549,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -9.0904,
+      "low": -16.1391,
+      "high": -2.0417,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_24",
@@ -2979,7 +3588,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 14.4291,
+      "low": 2.8841,
+      "high": 25.9741,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_32",
@@ -3013,7 +3629,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 1.1789,
+      "low": -3.1981,
+      "high": 5.5559,
+      "same_sign": false
+    }
   },
   {
     "id": "sd_30",
@@ -3045,7 +3668,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -2.8523,
+      "low": -5.5463,
+      "high": -0.1584,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_34",
@@ -3079,7 +3709,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -3.3289,
+      "low": -8.7475,
+      "high": 2.0898,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_35",
@@ -3111,7 +3748,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -3.3548,
+      "low": -6.6952,
+      "high": -0.0144,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_31",
@@ -3145,7 +3789,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.0683,
+      "low": -3.1795,
+      "high": 1.043,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_22",
@@ -3177,7 +3828,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 0.085,
+      "low": -1.8541,
+      "high": 2.0241,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_23",
@@ -3209,7 +3867,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.405,
+      "low": -2.8884,
+      "high": 0.0784,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_27",
@@ -3241,7 +3906,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -6.4629,
+      "low": -10.8257,
+      "high": -2.1,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_33",
@@ -3273,7 +3945,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -0.3484,
+      "low": -1.6655,
+      "high": 0.9687,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_25",
@@ -3305,7 +3984,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 3.9283,
+      "low": 0.8316,
+      "high": 7.025,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_59",
@@ -3337,7 +4023,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -18.3762,
+      "low": -45.3627,
+      "high": 8.6103,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_39",
@@ -3369,7 +4062,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.8592,
+      "low": -8.3666,
+      "high": 4.6482,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_48",
@@ -3401,7 +4101,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -10.7543,
+      "low": -24.7914,
+      "high": 3.2828,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_90",
@@ -3433,7 +4140,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -8.7827,
+      "low": -23.4392,
+      "high": 5.8737,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_81",
@@ -3465,7 +4179,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -3.3315,
+      "low": -6.248,
+      "high": -0.415,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_88",
@@ -3497,7 +4218,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -10.1116,
+      "low": -21.4608,
+      "high": 1.2376,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_71",
@@ -3529,7 +4257,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -5.6795,
+      "low": -12.1575,
+      "high": 0.7985,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_66",
@@ -3563,7 +4298,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -17.3953,
+      "low": -32.8357,
+      "high": -1.9548,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_68",
@@ -3595,7 +4337,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.5552,
+      "low": -4.8439,
+      "high": 1.7334,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_80",
@@ -3630,7 +4379,14 @@
     "fail_reasons": [
       "placebo_no",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -9.5939,
+      "low": -21.0357,
+      "high": 1.8479,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_73",
@@ -3664,7 +4420,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "placebo_no"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 6.9451,
+      "low": -1.3911,
+      "high": 15.2813,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_97",
@@ -3700,7 +4463,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 6.4391,
+      "low": -2.6629,
+      "high": 15.5412,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_51",
@@ -3732,7 +4502,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 14.5355,
+      "low": 3.4048,
+      "high": 25.6663,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_57",
@@ -3764,7 +4541,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.544,
+      "low": -3.0712,
+      "high": -0.0167,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_65",
@@ -3796,7 +4580,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -8.692,
+      "low": -13.114,
+      "high": -4.27,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_49",
@@ -3828,7 +4619,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 5.3222,
+      "low": -2.3786,
+      "high": 13.023,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_55",
@@ -3860,7 +4658,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -13.6577,
+      "low": -35.7803,
+      "high": 8.4649,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_40",
@@ -3892,7 +4697,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 6.9065,
+      "low": -0.6255,
+      "high": 14.4385,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_43",
@@ -3924,7 +4736,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 5.061,
+      "low": -7.4117,
+      "high": 17.5337,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_47",
@@ -3956,7 +4775,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -3.0759,
+      "low": -8.4636,
+      "high": 2.3118,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_87",
@@ -3988,7 +4814,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 10.5864,
+      "low": 0.8195,
+      "high": 20.3534,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_50",
@@ -4020,7 +4853,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 6.3848,
+      "low": -5.5957,
+      "high": 18.3653,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_64",
@@ -4052,7 +4892,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -2.363,
+      "low": -5.6874,
+      "high": 0.9614,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_105",
@@ -4084,7 +4931,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -2.5851,
+      "low": -3.9442,
+      "high": -1.2259,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_110",
@@ -4116,7 +4970,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -2.0186,
+      "low": -6.7183,
+      "high": 2.6812,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_134",
@@ -4148,7 +5009,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -3.4508,
+      "low": -11.4799,
+      "high": 4.5782,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_120",
@@ -4180,7 +5048,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -6.4984,
+      "low": -16.7175,
+      "high": 3.7207,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_111",
@@ -4212,7 +5087,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -4.5797,
+      "low": -9.0631,
+      "high": -0.0963,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_112",
@@ -4244,7 +5126,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -7.6503,
+      "low": -16.5625,
+      "high": 1.2619,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_94",
@@ -4279,7 +5168,14 @@
     "fail_reasons": [
       "placebo_no",
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 4.0931,
+      "low": -4.885,
+      "high": 13.0711,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_95",
@@ -4314,7 +5210,14 @@
     "fail_reasons": [
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -5.6763,
+      "low": -13.0927,
+      "high": 1.7401,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_121",
@@ -4348,7 +5251,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.0349,
+      "low": -4.2841,
+      "high": 2.2142,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_127",
@@ -4380,7 +5290,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -8.0166,
+      "low": -16.4147,
+      "high": 0.3815,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_126",
@@ -4412,7 +5329,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -4.5429,
+      "low": -10.0842,
+      "high": 0.9984,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_96",
@@ -4446,7 +5370,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -3.7345,
+      "low": -11.7672,
+      "high": 4.2983,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_142",
@@ -4480,7 +5411,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -3.8198,
+      "low": -8.7852,
+      "high": 1.1457,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_60",
@@ -4516,7 +5454,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.5781,
+      "low": -8.4553,
+      "high": 5.2991,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_122",
@@ -4550,7 +5495,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -2.2892,
+      "low": -4.4645,
+      "high": -0.1139,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_77",
@@ -4586,7 +5538,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -8.5333,
+      "low": -16.3214,
+      "high": -0.7452,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_141",
@@ -4620,7 +5579,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "placebo_no"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -3.2941,
+      "low": -16.9883,
+      "high": 10.4,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_93",
@@ -4655,7 +5621,14 @@
     "fail_reasons": [
       "placebo_no",
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 5.3457,
+      "low": 0.3966,
+      "high": 10.2949,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_135",
@@ -4689,7 +5662,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 5.2792,
+      "low": -1.1897,
+      "high": 11.7482,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_42",
@@ -4721,7 +5701,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 7.1268,
+      "low": -2.883,
+      "high": 17.1365,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_143",
@@ -4756,7 +5743,14 @@
     "fail_reasons": [
       "placebo_no",
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 1.8576,
+      "low": -6.1084,
+      "high": 9.8236,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_124",
@@ -4790,7 +5784,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -2.2262,
+      "low": -8.4265,
+      "high": 3.9741,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_108",
@@ -4824,7 +5825,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "placebo_no"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 4.345,
+      "low": -0.1613,
+      "high": 8.8513,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_113",
@@ -4859,7 +5867,14 @@
     "fail_reasons": [
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -0.1624,
+      "low": -3.3638,
+      "high": 3.0391,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_92",
@@ -4895,7 +5910,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 4.6782,
+      "low": -4.1233,
+      "high": 13.4796,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_109",
@@ -4930,7 +5952,14 @@
     "fail_reasons": [
       "placebo_no",
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.5479,
+      "low": -7.0515,
+      "high": 3.9557,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_148",
@@ -4966,7 +5995,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.0103,
+      "low": -3.1369,
+      "high": 1.1163,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_140",
@@ -5001,7 +6037,14 @@
     "fail_reasons": [
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.8547,
+      "low": -8.6704,
+      "high": 4.9611,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_133",
@@ -5035,7 +6078,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -13.9601,
+      "low": -22.8224,
+      "high": -5.0978,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_129",
@@ -5070,7 +6120,14 @@
     "fail_reasons": [
       "placebo_no",
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -6.9317,
+      "low": -14.0841,
+      "high": 0.2207,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_38",
@@ -5102,7 +6159,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 3.4027,
+      "low": -0.0825,
+      "high": 6.8879,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_98",
@@ -5138,7 +6202,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -5.3228,
+      "low": -12.5253,
+      "high": 1.8796,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_37",
@@ -5170,7 +6241,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -5.1643,
+      "low": -9.4986,
+      "high": -0.8299,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_101",
@@ -5202,7 +6280,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 2.7637,
+      "low": -2.8049,
+      "high": 8.3322,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_76",
@@ -5234,7 +6319,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 6.0797,
+      "low": -13.632,
+      "high": 25.7914,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_136",
@@ -5270,7 +6362,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -5.1637,
+      "low": -11.4029,
+      "high": 1.0754,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_123",
@@ -5306,7 +6405,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.6686,
+      "low": -8.7982,
+      "high": 5.461,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_114",
@@ -5338,7 +6444,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 2.4153,
+      "low": 0.5019,
+      "high": 4.3288,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_102",
@@ -5372,7 +6485,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 4.6903,
+      "low": -13.5827,
+      "high": 22.9634,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_147",
@@ -5406,7 +6526,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -4.9626,
+      "low": -12.8746,
+      "high": 2.9494,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_151",
@@ -5438,7 +6565,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -2.612,
+      "low": -10.9606,
+      "high": 5.7366,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_52",
@@ -5474,7 +6608,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 4.6016,
+      "low": -1.4284,
+      "high": 10.6317,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_125",
@@ -5508,7 +6649,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -3.3248,
+      "low": -7.0191,
+      "high": 0.3696,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_144",
@@ -5544,7 +6692,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 1.0627,
+      "low": -1.0647,
+      "high": 3.19,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_44",
@@ -5576,7 +6731,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 1.683,
+      "low": -3.8856,
+      "high": 7.2516,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_63",
@@ -5608,7 +6770,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -6.9611,
+      "low": -12.2191,
+      "high": -1.7032,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_131",
@@ -5642,7 +6811,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 2.7563,
+      "low": 0.7179,
+      "high": 4.7947,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_75",
@@ -5677,7 +6853,14 @@
     "fail_reasons": [
       "placebo_no",
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 4.8778,
+      "low": -2.4548,
+      "high": 12.2104,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_69",
@@ -5709,7 +6892,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 1.286,
+      "low": -7.4617,
+      "high": 10.0336,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_115",
@@ -5744,7 +6934,14 @@
     "fail_reasons": [
       "placebo_no",
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 7.0759,
+      "low": 0.3251,
+      "high": 13.8268,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_128",
@@ -5780,7 +6977,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -3.2664,
+      "low": -5.9281,
+      "high": -0.6046,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_119",
@@ -5815,7 +7019,14 @@
     "fail_reasons": [
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 2.291,
+      "low": -1.5675,
+      "high": 6.1496,
+      "same_sign": false
+    }
   },
   {
     "id": "sd_137",
@@ -5850,7 +7061,14 @@
     "fail_reasons": [
       "placebo_no",
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -4.6571,
+      "low": -10.7604,
+      "high": 1.4462,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_146",
@@ -5886,7 +7104,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -2.3516,
+      "low": -5.127,
+      "high": 0.4239,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_82",
@@ -5922,7 +7147,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 14.03,
+      "low": 2.0421,
+      "high": 26.018,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_89",
@@ -5954,7 +7186,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.1235,
+      "low": -2.1109,
+      "high": -0.136,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_132",
@@ -5990,7 +7229,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -6.3264,
+      "low": -10.7186,
+      "high": -1.9342,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_139",
@@ -6026,7 +7272,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -12.2772,
+      "low": -35.0911,
+      "high": 10.5367,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_41",
@@ -6058,7 +7311,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.7988,
+      "low": -3.4361,
+      "high": -0.1616,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_117",
@@ -6094,7 +7354,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 3.1722,
+      "low": -5.0226,
+      "high": 11.3671,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_61",
@@ -6130,7 +7397,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 7.9513,
+      "low": -11.1654,
+      "high": 27.0681,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_54",
@@ -6162,7 +7436,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 2.5427,
+      "low": -0.0882,
+      "high": 5.1737,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_103",
@@ -6198,7 +7479,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -37.6979,
+      "low": -63.6729,
+      "high": -11.7228,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_149",
@@ -6234,7 +7522,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -6.3737,
+      "low": -18.939,
+      "high": 6.1917,
+      "same_sign": false
+    }
   },
   {
     "id": "sd_78",
@@ -6266,7 +7561,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 2.022,
+      "low": -1.4626,
+      "high": 5.5065,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_83",
@@ -6298,7 +7600,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 5.9092,
+      "low": 1.4816,
+      "high": 10.3367,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_62",
@@ -6333,7 +7642,14 @@
     "fail_reasons": [
       "placebo_no",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 2.6701,
+      "low": -0.3587,
+      "high": 5.6988,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_79",
@@ -6365,7 +7681,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 2.4742,
+      "low": 0.4832,
+      "high": 4.4652,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_86",
@@ -6400,7 +7723,14 @@
     "fail_reasons": [
       "placebo_no",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.0664,
+      "low": -2.1399,
+      "high": 0.0072,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_99",
@@ -6436,7 +7766,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -6.8227,
+      "low": -15.845,
+      "high": 2.1996,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_107",
@@ -6470,7 +7807,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -0.7684,
+      "low": -2.5731,
+      "high": 1.0363,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_91",
@@ -6504,7 +7848,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "placebo_no"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -6.4561,
+      "low": -10.9486,
+      "high": -1.9637,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_67",
@@ -6536,7 +7887,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -4.7658,
+      "low": -8.777,
+      "high": -0.7545,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_56",
@@ -6572,7 +7930,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 1.2939,
+      "low": -2.1516,
+      "high": 4.7394,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_72",
@@ -6604,7 +7969,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -3.2238,
+      "low": -7.457,
+      "high": 1.0095,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_58",
@@ -6638,7 +8010,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 2.7059,
+      "low": 0.4439,
+      "high": 4.9679,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_70",
@@ -6673,7 +8052,14 @@
     "fail_reasons": [
       "placebo_no",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.2508,
+      "low": -2.5065,
+      "high": 0.005,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_138",
@@ -6709,7 +8095,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 0.2812,
+      "low": -0.9951,
+      "high": 1.5575,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_45",
@@ -6744,7 +8137,14 @@
     "fail_reasons": [
       "placebo_no",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 0.9462,
+      "low": -1.6292,
+      "high": 3.5216,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_74",
@@ -6780,7 +8180,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.0739,
+      "low": -4.3961,
+      "high": 2.2483,
+      "same_sign": true
+    }
   },
   {
     "id": "cc_1",
@@ -6812,7 +8219,14 @@
     "perm": null,
     "placebo": null,
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -0.7543,
+      "low": -2.1781,
+      "high": 0.6695,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_84",
@@ -6847,7 +8261,14 @@
     "fail_reasons": [
       "placebo_no",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 0.6791,
+      "low": -0.0247,
+      "high": 1.3829,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_118",
@@ -6879,7 +8300,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.1532,
+      "low": -2.5577,
+      "high": 0.2514,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_116",
@@ -6914,7 +8342,14 @@
     "fail_reasons": [
       "placebo_no",
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -0.8071,
+      "low": -2.1314,
+      "high": 0.5173,
+      "same_sign": true
+    }
   },
   {
     "id": "cc_3",
@@ -6946,7 +8381,14 @@
     "perm": null,
     "placebo": null,
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.135,
+      "low": -2.6175,
+      "high": 0.3476,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_106",
@@ -6981,7 +8423,14 @@
     "fail_reasons": [
       "placebo_no",
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -4.3051,
+      "low": -8.3079,
+      "high": -0.3024,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_150",
@@ -7017,7 +8466,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -5.618,
+      "low": -9.4909,
+      "high": -1.7452,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_85",
@@ -7049,7 +8505,14 @@
     "perm": "3/3",
     "placebo": "YES",
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 1.9394,
+      "low": -0.6073,
+      "high": 4.486,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_145",
@@ -7083,7 +8546,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "perm_partial"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 3.3873,
+      "low": 0.5911,
+      "high": 6.1836,
+      "same_sign": true
+    }
   },
   {
     "id": "cc_2",
@@ -7115,7 +8585,14 @@
     "perm": null,
     "placebo": null,
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -0.5376,
+      "low": -1.7257,
+      "high": 0.6504,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_104",
@@ -7151,7 +8628,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -3.4075,
+      "low": -6.7957,
+      "high": -0.0194,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_100",
@@ -7187,7 +8671,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.9502,
+      "low": -4.5712,
+      "high": 0.6709,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_53",
@@ -7221,7 +8712,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "placebo_no"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": 2.3416,
+      "low": 0.9491,
+      "high": 3.7341,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_46",
@@ -7255,7 +8753,14 @@
     "checks_passed": false,
     "fail_reasons": [
       "placebo_no"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -1.5237,
+      "low": -3.5701,
+      "high": 0.5228,
+      "same_sign": true
+    }
   },
   {
     "id": "sd_130",
@@ -7291,7 +8796,14 @@
       "placebo_no",
       "perm_partial",
       "ci_crosses_zero"
-    ]
+    ],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -4.1961,
+      "low": -11.5039,
+      "high": 3.1117,
+      "same_sign": true
+    }
   },
   {
     "id": "cc_4",
@@ -7323,7 +8835,14 @@
     "perm": null,
     "placebo": null,
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -0.122,
+      "low": -0.5298,
+      "high": 0.2858,
+      "same_sign": true
+    }
   },
   {
     "id": "cc_5",
@@ -7355,6 +8874,13 @@
     "perm": null,
     "placebo": null,
     "checks_passed": true,
-    "fail_reasons": []
+    "fail_reasons": [],
+    "sgr2": {
+      "unit": "pct",
+      "effect": -0.0983,
+      "low": -0.447,
+      "high": 0.2504,
+      "same_sign": true
+    }
   }
 ]

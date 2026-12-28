@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Data — SGR lunar wave and phase findings table | Artem Tysiatskii</title>
-<meta name="description" content="Full table of SGR findings: 218 rows from three sources — cross-city, single NYC database, and Google Trends. Lunar wave/phase window, indicator, effect size, TIER, epoch, source. Filterable by trigger.">
+<title>Data — SGR 2 and SGR 1.1 signal tables across the lunar cycle | Artem Tysiatskii</title>
+<meta name="description" content="Two tables: 184 SGR 2 signals across the sixteen states of the lunar cycle (cities, 911, EMS, search queries, sleep) and the full SGR 1.1 table of 218 findings, 206 of which keep their direction under the new method.">
 <link rel="canonical" href="https://tysiatskii.com/data">
 <link rel="alternate" hreflang="ru" href="https://tysiatskii.com/data">
 <link rel="alternate" hreflang="en" href="https://tysiatskii.com/en/data">
 <link rel="alternate" hreflang="x-default" href="https://tysiatskii.com/data">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Data — SGR lunar wave and phase findings table | Artem Tysiatskii">
-<meta property="og:description" content="Full table of SGR findings: 218 rows from three sources — cross-city, single NYC database, and Google Trends. Lunar wave/phase window, indicator, effect size, TIER, epoch, source. Filterable by trigger.">
+<meta property="og:title" content="Data — SGR 2 and SGR 1.1 signal tables across the lunar cycle | Artem Tysiatskii">
+<meta property="og:description" content="Two tables: 184 SGR 2 signals across the sixteen states of the lunar cycle (cities, 911, EMS, search queries, sleep) and the full SGR 1.1 table of 218 findings, 206 of which keep their direction under the new method.">
 <meta property="og:url" content="https://tysiatskii.com/data">
 <meta property="og:image" content="https://tysiatskii.com/assets/img/og-cover.png">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Data — SGR lunar wave and phase findings table | Artem Tysiatskii">
-<meta name="twitter:description" content="Full table of SGR findings: 218 rows from three sources — cross-city, single NYC database, and Google Trends. Lunar wave/phase window, indicator, effect size, TIER, epoch, source. Filterable by trigger.">
+<meta name="twitter:title" content="Data — SGR 2 and SGR 1.1 signal tables across the lunar cycle | Artem Tysiatskii">
+<meta name="twitter:description" content="Two tables: 184 SGR 2 signals across the sixteen states of the lunar cycle (cities, 911, EMS, search queries, sleep) and the full SGR 1.1 table of 218 findings, 206 of which keep their direction under the new method.">
 <meta name="twitter:image" content="https://tysiatskii.com/assets/img/og-cover.png">
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/img/favicon-32.png">
 <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
@@ -28,7 +28,8 @@
 <link rel="stylesheet" href="../../assets/css/tokens.css">
 <link rel="stylesheet" href="../../assets/css/base.css">
 <link rel="stylesheet" href="../../assets/css/main.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "SGR findings table — lunar wave/phase windows × crime, EMS, health and search-behavior effects", "description": "Full table of SGR findings (218 rows): cross-city meta-analysis, single NYC 911/EMS database, and an expanding Google Trends block, with lunar wave/phase window, indicator, effect size (Hedges' g, bootstrap 95% CI), TIER level, epoch, and check status. Filterable by 13 triggers, sorted by freshness.", "url": "https://tysiatskii.com/en/data", "temporalCoverage": "2001-01-01/2025-12-31", "variableMeasured": ["Abdomen", "Aggression 911", "Alarms 911", "Ambulance", "Ambulance 911", "Arrest 911", "Bleeding", "Bleeding 911", "Burglary 911", "Cardiology", "Cardiology 911", "Conflicts 911", "Consciousness", "Crimes 911", "Disorderly 911", "Fire 911", "Firearms 911", "Investigation 911", "Larceny 911", "Legal 911", "Misc", "Neurology", "Obstetrics", "Patrol 911", "Police Assist 911", "Property crime", "Psychiatry", "Psychiatry 911", "Respiratory", "Robbery", "Threat 911", "Traffic", "Traffic 911", "Trauma", "Trauma 911", "Vascular", "Vehicle theft", "Violence"], "creator": {"@type": "Person", "@id": "https://tysiatskii.com/#person", "name": "Artem Tysiatskii"}, "license": "https://creativecommons.org/licenses/by/4.0/", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://tysiatskii.com/assets/data/table.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://github.com/TemaTys/seleno-gravitational-rhythm/blob/main/outputs/verdicts/sgr_meta_family.csv"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://github.com/TemaTys/seleno-gravitational-rhythm/blob/main/outputs/verdicts/sgr_single_verdict_signals.csv"}], "identifier": "https://doi.org/10.5281/zenodo.20518660"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "SGR findings table — lunar wave/phase windows × crime, EMS, health and search-behavior effects", "description": "Full table of SGR findings (218 rows): cross-city meta-analysis, single NYC 911/EMS database, and an expanding Google Trends block, with lunar wave/phase window, indicator, effect size (Hedges' g, bootstrap 95% CI), TIER level, epoch, and check status. Filterable by 13 triggers, sorted by freshness.", "url": "https://tysiatskii.com/en/data", "temporalCoverage": "2001-01-01/2025-12-31", "variableMeasured": ["Abdomen", "Aggression 911", "Alarms 911", "Ambulance", "Ambulance 911", "Arrest 911", "Bleeding", "Bleeding 911", "Burglary 911", "Cardiology", "Cardiology 911", "Conflicts 911", "Consciousness", "Crimes 911", "Disorderly 911", "Fire 911", "Firearms 911", "Investigation 911", "Larceny 911", "Legal 911", "Misc", "Neurology", "Obstetrics", "Patrol 911", "Police Assist 911", "Property crime", "Psychiatry", "Psychiatry 911", "Respiratory", "Robbery", "Threat 911", "Traffic", "Traffic 911", "Trauma", "Trauma 911", "Vascular", "Vehicle theft", "Violence"], "creator": {"@type": "Person", "@id": "https://tysiatskii.com/#person", "name": "Artem Tysiatskii"}, "license": "https://creativecommons.org/licenses/by/4.0/", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://tysiatskii.com/assets/data/table.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://github.com/TemaTys/seleno-gravitational-rhythm/blob/v1.1.0/outputs/verdicts/sgr_meta_family.csv"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://github.com/TemaTys/seleno-gravitational-rhythm/blob/v1.1.0/outputs/verdicts/sgr_single_verdict_signals.csv"}], "identifier": "https://doi.org/10.5281/zenodo.20691966"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "SGR 2 signals across the sixteen states of the lunar cycle", "description": "184 SGR 2 signals: pooled city estimates, New York City 911 and EMS, search queries and sleep. Each signal carries the state of the cycle (twelve windows and four gaps), the indicator, the effect in percent, SD or minutes, the 95% confidence interval, the p-value and the estimates for the two periods.", "url": "https://tysiatskii.com/en/data#sgr2", "inLanguage": "en", "temporalCoverage": "1979/2026", "creator": {"@type": "Person", "@id": "https://tysiatskii.com/#person", "name": "Artem Tysiatskii"}, "license": "https://creativecommons.org/licenses/by/4.0/", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://tysiatskii.com/assets/data/sgr2.json"}], "isBasedOn": "https://github.com/TemaTys/seleno-gravitational-rhythm", "identifier": "https://doi.org/10.5281/zenodo.20518660"}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -49,6 +50,7 @@
     <nav class="main-nav" aria-label="Primary">
       <ul class="main-nav__list">
           <li><a href="../../en/index.html">Home</a></li>
+          <li><a class="nav-new" href="../../en/sgr2/index.html">SGR 2</a></li>
           <li><a href="../../en/hypothesis/index.html">Hypothesis & paper</a></li>
           <li><a href="../../en/data/index.html" aria-current="page">Data</a></li>
           <li><a href="../../en/faq/index.html">FAQ</a></li>
@@ -69,12 +71,73 @@
 <section class="section section--tight">
   <div class="wrap wrap--prose">
     <span class="eyebrow">Data</span>
-    <h1>Findings table: lunar waves and phases × effects</h1>
-    <p class="hero__lede" style="margin-top:var(--space-4)">All 218 rows from three sources: a cross-city meta-analysis (5 US metros), a single NYC 911/EMS database, and a Google Trends block — this search-behavior slice is still expanding, with new queries added as testing continues. The table includes every finding without filtering out failures: rows that did not pass every check (permutation test, placebo resampling, 95% CI crossing zero) are flagged, not hidden.</p>
+    <h1>SGR signal tables: sixteen states of the lunar cycle</h1>
+    <p class="hero__lede" style="margin-top:var(--space-4)">There are two tables here. The first holds the SGR 2 signals: 184 rows across the sixteen states of the cycle, as a percentage of an ordinary day. The second is the full table of part one, SGR 1.1: all 218 findings, each now carrying an estimate from the new method; 206 of 218 keep their direction.</p>
+    <p class="btn-row" style="margin-top:var(--space-6)">
+      <a class="btn btn--primary" href="#sgr2">SGR 2 signals</a>
+      <a class="btn btn--outline" href="#sgr11">SGR 1.1 table</a>
+    </p>
   </div>
 </section>
-<section class="section section--tight" style="padding-top:0">
+<section class="section section--tight section-anchor" id="sgr2" style="padding-top:0">
   <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">SGR 2 &middot; 2026</span>
+      <h2>SGR 2 signals by state of the cycle</h2>
+      <p>Twelve windows and the four gaps between them. Pick a state of the cycle or a source, and the table shows which indicators run above or below an ordinary day.</p>
+    </div>
+    <div class="filter-bar" data-sgr2-filters></div>
+    <p class="table-summary" data-sgr2-summary></p>
+    <div class="table-scroll table-scroll--box">
+      <table class="data-table data-table--sgr2" data-sgr2-table data-src="../../assets/data/sgr2.json">
+        <caption>SGR 2 signals: 184 rows from assets/data/sgr2.json, covering cities, New York City 911 and EMS, search queries and sleep.</caption>
+        <thead>
+          <tr>
+        <th>State</th>
+        <th>Indicator</th>
+        <th>Family</th>
+        <th>Effect (95% CI)</th>
+        <th>Periods and series</th>
+        <th>Source</th>
+          </tr>
+        </thead>
+        <tbody data-sgr2-tbody>
+          <tr><td colspan="6" class="data-table__empty">Loading…</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card-grid" style="margin-top:var(--space-10)">
+      <div class="card">
+        <h3>How rows are selected</h3>
+        <p>For 911, EMS and search queries, the table lists signals that point the same way in both periods (before March 2020 and since July 2021) and reach p < 0.05 on the full series. For cities and sleep it lists estimates with p < 0.05.</p>
+      </div>
+      <div class="card">
+        <h3>How to read the effect</h3>
+        <p>For events, the effect is a percentage of the mean daily count on the same weekdays of the same month. For search queries it is in standard deviations of the cleaned index (SD); for sleep, in minutes. The “Periods and series” column shows the estimates for the two periods or the number of series with the same sign.</p>
+      </div>
+      <div class="card">
+        <h3>Full data</h3>
+        <p>All 5,024 estimates (314 indicators × 16 states) are published in <code>results/table.json</code> in the repository, together with the code that produces them.</p>
+        <p class="note" style="margin-top:var(--space-4)"><a href="../../assets/data/sgr2.json">assets/data/sgr2.json</a> &middot; <a href="https://github.com/TemaTys/seleno-gravitational-rhythm/tree/main/results">results on GitHub</a> &middot; <a href="../../en/sgr2/index.html">SGR 2 article</a></p>
+      </div>
+    </div>
+    <figure class="figure-card" style="margin-top:var(--space-10)">
+      <a href="../../assets/img/sgr2/fig4_windows_en.png"><img src="../../assets/img/sgr2/fig4_windows_en.png" alt="The map of the cycle for six kinds of events" width="2115" height="1066" loading="lazy"></a>
+      <figcaption>The map of the cycle for six kinds of events: each of the 16 states relative to all other days, % of the mean day.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="section section--tight section-anchor" id="sgr11" style="background:var(--color-surface-2);border-top:1px solid var(--color-divider);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">SGR 1.1 &middot; part one</span>
+      <h2>SGR 1.1 findings table: lunar waves and phases × effects</h2>
+    </div>
+    <p class="table-lede">All 218 rows from three sources: a cross-city meta-analysis (5 US metros), a single NYC 911/EMS database, and a Google Trends block — this search-behavior slice is still expanding, with new queries added as testing continues. The table includes every finding without filtering out failures: rows that did not pass every check (permutation test, placebo resampling, 95% CI crossing zero) are flagged, not hidden.</p>
+    <div class="voice-block voice-block--results" style="max-width:78ch;margin-bottom:var(--space-8)">
+      <span class="voice-block__label">SGR 2</span>
+      <p style="margin-top:0">In SGR 2 every row is re-estimated with the new method on the same period: 206 of 218 keep their direction. The new estimate is shown as the second line of the effect cell.</p>
+    </div>
     <div class="filter-bar" data-sgr-filters></div>
     <p class="table-summary" data-sgr-summary></p>
     <div class="table-scroll">
@@ -99,8 +162,8 @@
     </div>
     <div class="card" style="margin-top:var(--space-10)">
       <h3>How the table works</h3>
-      <p>The table renders client-side from <code>assets/data/table.json</code> (218 records, fields documented inside the file itself) — no backend involved. Nothing is filtered out: rows that did not pass every check (permutation test, placebo resampling, or a 95% CI crossing zero) stay in the table and are flagged with a note explaining why on hover. Default sort is by freshness: newest Google Trends findings first, then the original cross-city and single-database set.</p>
-      <p class="note" style="margin-top:var(--space-4)"><a href="../../assets/data/table.json">assets/data/table.json</a> &middot; <a href="https://github.com/TemaTys/seleno-gravitational-rhythm">Full SGR repository</a></p>
+      <p>The table renders client-side from <code>assets/data/table.json</code> (218 records, fields documented inside the file itself) — no backend involved. Nothing is filtered out: rows that did not pass every check (permutation test, placebo resampling, or a 95% CI crossing zero) stay in the table and are flagged with a note explaining why on hover. Default sort is by freshness: newest Google Trends findings first, then the original cross-city and single-database set. The “SGR 2” line in the effect cell is the same signal re-estimated with the new method on the same period, in percent or SD.</p>
+      <p class="note" style="margin-top:var(--space-4)"><a href="../../assets/data/table.json">assets/data/table.json</a> &middot; <a href="https://github.com/TemaTys/seleno-gravitational-rhythm">Full SGR repository</a> &middot; <a href="https://github.com/TemaTys/seleno-gravitational-rhythm/tree/v1.1.0/outputs/verdicts">Original SGR 1.1 tables (v1.1.0)</a></p>
     </div>
   </div>
 </section>
@@ -121,5 +184,6 @@
 </footer>
 <script src="../../assets/js/main.js"></script>
 <script src="../../assets/js/data-table.js"></script>
+<script src="../../assets/js/sgr2-table.js"></script>
 </body>
 </html>
